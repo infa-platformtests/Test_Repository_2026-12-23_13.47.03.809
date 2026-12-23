@@ -4,7 +4,7 @@
     "idmcRelease" : null,
     "productRelease" : null,
     "id" : "8I6myZXGzxdlPu6pXJSXAM",
-    "name" : "Project_With_Dependencies_PullByCommitHash_Renamed",
+    "name" : "Project_With_Dependencies_PullByCommitHash",
     "type" : "Project",
     "metadata" : {
       "modelVersion" : {
@@ -21,7 +21,7 @@
     }
   },
   "dataFileExtension" : "json",
-  "updateTime" : "2026-12-23T08:20:21.502Z",
+  "updateTime" : "2026-12-23T08:20:34.591Z",
   "objectRefs" : [ ],
   "readableFileExtension" : null,
   "readableFilePresent" : false
