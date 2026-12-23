@@ -81,33 +81,8 @@
             "useSuccessFile" : "false"
           }
         }
-      },
-      {
-        "augmented" : "false",
-        "createTime" : "2019-06-20T00:04:10.626Z",
-        "name" : "DataMasking",
-        "groups" : [
-          {
-            "input" : "true",
-            "name" : "InputGroup",
-            "output" : "false",
-            "rules" : [
-              {
-                "bulkRename" : "false",
-                "include" : "true"
-              }
-            ]
-          },
-          {
-            "input" : "false",
-            "name" : "OutputGroup",
-            "output" : "true"
-          }
-        ],
-        "dmoMode" : "SIMPLE",
-        "locale" : "en_US"
       }
     ]
   },
-  "vcsExportTime" : "2026-12-23 00:20:52 PST"
+  "vcsExportTime" : "2026-12-23 00:23:10 PST"
 }
