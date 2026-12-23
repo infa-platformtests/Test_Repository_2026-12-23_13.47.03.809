@@ -1,7 +1,7 @@
 {
   "content" : {
     "allowMaxFieldLength" : "false",
-    "name" : "Versioned Mapping - Rename",
+    "name" : "Versioned Mapping - Rename renamed",
     "specialCharacterSupport" : "false",
     "links" : [
       {
@@ -83,5 +83,5 @@
       }
     ]
   },
-  "vcsExportTime" : "2026-12-23 00:18:01 PST"
+  "vcsExportTime" : "2026-12-23 00:19:41 PST"
 }
